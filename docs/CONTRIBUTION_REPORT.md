@@ -1,6 +1,6 @@
 # 📊 Relatório de Contribuições do Projeto
 
-**Última atualização:** 30/11/2026 00:34
+**Última atualização:** 07/12/2026 00:32
 
 ---
 
@@ -18,17 +18,23 @@
 | Victor Samuel         |        14 |       422 |        60 |         11 |             13 |               3 |
 | Victor-477            |        17 |     80206 |     37635 |       1510 |              0 |               0 |
 | Yan Oyama             |        30 |      2008 |       228 |         33 |             15 |               3 |
-| github-actions[bot]   |       254 |      1578 |      1540 |          3 |            254 |               1 |
+| github-actions[bot]   |       255 |      1582 |      1546 |          3 |            255 |               1 |
 | github-classroom[bot] |         1 |      2152 |         0 |         45 |              1 |              13 |
 
 
 ## 📅 Contribuições Semanais (Todo o Semestre)
 
-**2026-11-16**: github-actions[bot]: 2
+**2026-11-30**: github-actions[bot]: 1
+
+**2026-11-23**: github-actions[bot]: 1
+
+**2026-11-16**: github-actions[bot]: 1
+
+**2026-11-09**: github-actions[bot]: 1
 
 **2026-11-02**: github-actions[bot]: 1
 
-**2026-10-26**: github-actions[bot]: 2
+**2026-10-26**: github-actions[bot]: 1
 
 **2026-10-19**: github-actions[bot]: 1
 
@@ -63,8 +69,6 @@
 **2026-06-29**: github-actions[bot]: 1
 
 **2026-06-22**: github-actions[bot]: 1
-
-**2026-06-15**: github-actions[bot]: 1
 
 
 
